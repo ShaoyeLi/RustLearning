@@ -1,0 +1,1 @@
+error: invalid character `%` in package name: `%E7%8C%9C%E6%95%B0%E5%AD%97`, the first character must be a Unicode XID start character (most letters or `_`)
